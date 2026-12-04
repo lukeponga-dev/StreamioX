@@ -53,6 +53,7 @@
 
     <!-- Primary action: high contrast, explicit content rendering, and Xbox focus visuals. -->
     <Style x:Key="PrimaryButtonStyle" TargetType="Button">
+        <Setter Property="FontFamily" Value="Segoe UI"/>
         <Setter Property="Template" Value="{StaticResource FluentButtonTemplate}"/>
         <Setter Property="Background" Value="{StaticResource AccentBrush}"/>
         <Setter Property="Foreground" Value="#FF06110A"/>
@@ -71,6 +72,7 @@
 
     <!-- Secondary actions retain readable labels and consistent pointer/controller states. -->
     <Style x:Key="SecondaryButtonStyle" TargetType="Button">
+        <Setter Property="FontFamily" Value="Segoe UI"/>
         <Setter Property="Template" Value="{StaticResource FluentButtonTemplate}"/>
         <Setter Property="Background" Value="#FF151B25"/>
         <Setter Property="Foreground" Value="{StaticResource TextPrimaryBrush}"/>
